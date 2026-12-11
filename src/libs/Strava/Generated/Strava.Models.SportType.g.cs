@@ -75,6 +75,10 @@ namespace Strava
         /// <summary>
         ///
         /// </summary>
+        HybridRacing,
+        /// <summary>
+        ///
+        /// </summary>
         IceSkate,
         /// <summary>
         ///
@@ -262,6 +266,7 @@ namespace Strava
                 SportType.Handcycle => "Handcycle",
                 SportType.HighIntensityIntervalTraining => "HighIntensityIntervalTraining",
                 SportType.Hike => "Hike",
+                SportType.HybridRacing => "HybridRacing",
                 SportType.IceSkate => "IceSkate",
                 SportType.InlineSkate => "InlineSkate",
                 SportType.Kayaking => "Kayaking",
@@ -328,6 +333,7 @@ namespace Strava
                 "Handcycle" => SportType.Handcycle,
                 "HighIntensityIntervalTraining" => SportType.HighIntensityIntervalTraining,
                 "Hike" => SportType.Hike,
+                "HybridRacing" => SportType.HybridRacing,
                 "IceSkate" => SportType.IceSkate,
                 "InlineSkate" => SportType.InlineSkate,
                 "Kayaking" => SportType.Kayaking,
